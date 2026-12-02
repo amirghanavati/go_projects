@@ -5,8 +5,9 @@ func FindMin(numbers *[]int) int {
 		return 0
 	}
 
-	min := (*numbers)[0]
-	for _, num := range *numbers {
+	values := *numbers
+	min := values[0]
+	for _, num := range values[1:] {
 		if num < min {
 			min = num
 		}

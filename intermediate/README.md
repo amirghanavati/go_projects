@@ -16,5 +16,5 @@
 | [FindMin](pointers-and-slices/find-min/) | Pointers and slices | Solved |
 | [ReverseSlice](pointers-and-slices/reverse-slice/) | Pointers and slices | Solved |
 | [SwapElements](pointers-and-slices/swap-elements/) | Pointers and slices | Solved |
-| [RemoveDuplicates](pointers-and-slices/remove-duplicates/) | Pointers and slices | Awaiting solution |
-| [TrimCapacity](pointers-and-slices/trim-capacity/) | Pointers and slices | Awaiting solution |
+| [RemoveDuplicates](pointers-and-slices/remove-duplicates/) | Pointers and slices | Solved |
+| [TrimCapacity](pointers-and-slices/trim-capacity/) | Pointers and slices | Solved |

@@ -15,3 +15,7 @@ func RemoveDuplicates(numbers *[]int)
 ## Example
 
 Starting with `values := []int{4, 1, 4, 7, 1}`, calling `RemoveDuplicates(&values)` leaves `values` equal to `[]int{4, 1, 7}` with length `3`.
+
+## Solution
+
+[Read the solution](solution/).

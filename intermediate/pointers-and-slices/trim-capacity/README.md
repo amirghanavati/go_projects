@@ -15,3 +15,7 @@ func TrimCapacity(numbers *[]int)
 ## Example
 
 For a slice with values `[]int{3, 1, 8}`, length `3`, and capacity `9`, calling `TrimCapacity(&values)` preserves the three values and leaves both length and capacity equal to `3`.
+
+## Solution
+
+[Read the solution](solution/).
