@@ -15,3 +15,7 @@ func AddElement(numbers *[]int, element int)
 ## Example
 
 Starting with `values := []int{8, 3}`, calling `AddElement(&values, 5)` leaves `values` equal to `[]int{8, 3, 5}`.
+
+## Solution
+
+[Read the solution](solution/).

@@ -14,3 +14,7 @@ func ReverseSlice(numbers *[]int)
 ## Example
 
 Starting with `values := []int{2, 8, 4, 9}`, calling `ReverseSlice(&values)` leaves `values` equal to `[]int{9, 4, 8, 2}`.
+
+## Solution
+
+[Read the solution](solution/).

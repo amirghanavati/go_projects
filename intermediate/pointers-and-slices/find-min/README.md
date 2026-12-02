@@ -14,3 +14,7 @@ func FindMin(numbers *[]int) int
 ## Example
 
 For `values := []int{6, -4, 9, -2}`, `FindMin(&values)` returns `-4`.
+
+## Solution
+
+[Read the solution](solution/).

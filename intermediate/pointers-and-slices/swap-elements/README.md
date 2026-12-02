@@ -14,3 +14,7 @@ func SwapElements(numbers *[]int, i, j int)
 ## Example
 
 Starting with `values := []int{7, 2, 6}`, calling `SwapElements(&values, 0, 2)` leaves `values` equal to `[]int{6, 2, 7}`. Calling `SwapElements(&values, 0, 3)` leaves it unchanged.
+
+## Solution
+
+[Read the solution](solution/).
