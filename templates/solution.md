@@ -1,13 +1,13 @@
-# پاسخ
+# Solution
 
-## رویکرد
+## Approach
 
-روش حل و دلیل انتخاب آن را توضیح بده.
+Explain how the solution works and why you chose this approach.
 
-## اجرا و تست
+## Running and testing
 
-دستورهای اجرای کد و تست‌ها را، در صورت وجود، بنویس.
+List the commands to run the code and its tests, when applicable.
 
-## ملاحظات
+## Considerations
 
-در صورت ارتباط با مسئله، پیچیدگی، حالت‌های مرزی یا تصمیم‌های مهم را توضیح بده.
+Discuss complexity, edge cases, or important design choices where relevant.

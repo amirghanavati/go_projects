@@ -1,17 +1,17 @@
 # go_projects
 
-آموزش‌ها، تمرین‌ها و پروژه‌های عملی Go در سطح متوسط و پیشرفته.
+Intermediate and advanced Go tutorials, exercises, and hands-on projects.
 
-| بخش | محتوا |
+| Section | Topics |
 | --- | --- |
-| [Intermediate](intermediate/) | طراحی پکیج، مدیریت خطا، تست و کار با فایل و HTTP |
-| [Advanced](advanced/) | هم‌روندی، طراحی سرویس، پروفایلینگ و بهینه‌سازی |
-| [Projects](projects/) | پروژه‌هایی که چند مبحث را در یک برنامه ترکیب می‌کنند |
+| [Intermediate](intermediate/) | Package design, error handling, testing, file I/O, and HTTP |
+| [Advanced](advanced/) | Concurrency, service design, profiling, and optimization |
+| [Projects](projects/) | Applications that put several Go concepts into practice |
 
-## ثبت سؤال و پاسخ
+## Adding exercises and solutions
 
-1. سؤال را در `README.md` پوشهٔ خودش ثبت می‌کنیم. مسیر تمرین‌ها `<level>/<topic>/<slug>/` و مسیر پروژه‌ها `projects/<slug>/` است. نام پوشه‌ها انگلیسی و با خط تیره است.
-2. لینک سؤال را با وضعیت «در انتظار پاسخ» به فهرست همان بخش اضافه می‌کنیم. صورت سؤال و فهرست در یک کامیت ثبت می‌شوند.
-3. پس از دریافت جواب، توضیح و کد را در زیرپوشهٔ `solution/` قرار می‌دهیم. لینک پاسخ را در صورت سؤال اضافه می‌کنیم، وضعیت فهرست را به «پاسخ ثبت شد» تغییر می‌دهیم و این تغییرات را در کامیتی جدا ثبت می‌کنیم.
+1. Write the exercise prompt in a `README.md` at `<level>/<topic>/<slug>/`. For a project, use `projects/<slug>/`. Use lowercase English names with hyphens for directory names.
+2. Add a link to the prompt in the section index and mark it **Awaiting solution**. Commit the prompt and the index update together.
+3. When the solution is ready, put the explanation and code in the exercise's `solution/` directory. Link to it from the prompt, change the index status to **Solved**, and commit these changes separately.
 
-[قالب سؤال](templates/exercise.md) و [قالب پاسخ](templates/solution.md) برای ثبت تمرین‌ها آماده‌اند. آموزش‌ها هم با شرح و کد نمونه در پوشهٔ موضوع خودشان قرار می‌گیرند.
+Use the [exercise template](templates/exercise.md) and [solution template](templates/solution.md) when adding exercises. Keep each tutorial and its sample code together in the relevant topic directory.

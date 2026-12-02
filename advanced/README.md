@@ -1,11 +1,11 @@
-# سطح پیشرفته | Advanced
+# Advanced
 
-| موضوع | مسیر |
+| Topic | Directory |
 | --- | --- |
-| هم‌روندی، لغو عملیات و کنترل تعداد کارهای هم‌زمان | `concurrency/` |
-| بنچمارک، پروفایلینگ و بهینه‌سازی | `performance/` |
-| طراحی سرویس، ارتباط با پایگاه داده و تراکنش | `services/` |
+| Concurrency, cancellation, and limiting concurrent work | `concurrency/` |
+| Benchmarks, profiling, and optimization | `performance/` |
+| Service design, database access, and transactions | `services/` |
 
-## فهرست آموزش‌ها و تمرین‌ها
+## Tutorials and exercises
 
-هنوز مطلبی ثبت نشده است.
+No entries yet.

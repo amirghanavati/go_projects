@@ -1,13 +1,13 @@
-# عنوان تمرین
+# Exercise title
 
-## صورت سؤال
+## Problem
 
-مسئله و نتیجهٔ مورد انتظار را توضیح بده.
+Describe the problem and the expected outcome.
 
-## الزامات
+## Requirements
 
-- ورودی و خروجی مورد انتظار، محدودیت‌ها و حالت‌های مرزی را بنویس.
+Specify the expected inputs and outputs, any constraints, and relevant edge cases.
 
-## نمونه
+## Example
 
-یک نمونه از ورودی و خروجی یا رفتار مورد انتظار را اضافه کن.
+Show an example input and output or describe the expected behavior.

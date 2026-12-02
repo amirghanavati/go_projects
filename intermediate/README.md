@@ -1,12 +1,12 @@
-# سطح متوسط | Intermediate
+# Intermediate
 
-| موضوع | مسیر |
+| Topic | Directory |
 | --- | --- |
-| رابط‌ها و طراحی پکیج | `interfaces-and-packages/` |
-| مدیریت خطا | `errors/` |
-| تست جدولی و تست HTTP | `testing/` |
-| ورودی‌وخروجی، JSON و HTTP | `io-and-http/` |
+| Interfaces and package design | `interfaces-and-packages/` |
+| Error handling | `errors/` |
+| Table-driven tests and HTTP testing | `testing/` |
+| I/O, JSON, and HTTP | `io-and-http/` |
 
-## فهرست آموزش‌ها و تمرین‌ها
+## Tutorials and exercises
 
-هنوز مطلبی ثبت نشده است.
+No entries yet.

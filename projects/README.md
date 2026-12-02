@@ -1,7 +1,7 @@
-# پروژه‌های عملی | Projects
+# Projects
 
-هر پروژه پوشهٔ خودش را دارد. صورت پروژه هدف، قابلیت‌های مورد انتظار و معیارهای پذیرش را مشخص می‌کند. پاسخ در پوشهٔ `solution/` همان پروژه قرار می‌گیرد.
+Each project has its own directory. The project brief describes the goal, required features, and acceptance criteria. The solution lives in the project's `solution/` directory.
 
-## فهرست پروژه‌ها
+## Project index
 
-هنوز پروژه‌ای ثبت نشده است.
+No projects yet.
