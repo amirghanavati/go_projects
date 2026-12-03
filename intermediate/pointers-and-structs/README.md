@@ -35,18 +35,6 @@ func GetSpeed(s *Scooter) int {
 }
 ```
 
-### Returning a field by value
-
-**Will an `int` returned from a field change if the field is updated later?**
-
-The returned `int` is a copy of the battery value at the time of the call. If `before := GetBattery(s)` captures `30` and another call later changes the battery to `35`, `before` still holds `30`.
-
-```go
-func GetBattery(s *Scooter) int {
-	return s.battery
-}
-```
-
 ### Updating caller-owned data
 
 **Can a function with no return values update the caller’s struct?**
