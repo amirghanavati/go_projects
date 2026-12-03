@@ -7,6 +7,7 @@
 | Table-driven tests and HTTP testing | `testing/` |
 | I/O, JSON, and HTTP | `io-and-http/` |
 | Pointers and slices | `pointers-and-slices/` |
+| Pointers and structs | `pointers-and-structs/` |
 
 ## Tutorials and exercises
 
@@ -18,3 +19,7 @@
 | [SwapElements](pointers-and-slices/swap-elements/) | Pointers and slices | Solved |
 | [RemoveDuplicates](pointers-and-slices/remove-duplicates/) | Pointers and slices | Solved |
 | [TrimCapacity](pointers-and-slices/trim-capacity/) | Pointers and slices | Solved |
+
+## Concept notes
+
+- [Structs, pointers, and numeric results](pointers-and-structs/)
