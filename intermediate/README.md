@@ -23,3 +23,4 @@
 ## Concept notes
 
 - [Structs, pointers, and numeric results](pointers-and-structs/)
+- [Struct composition and slice operations](structs-and-slices/)
