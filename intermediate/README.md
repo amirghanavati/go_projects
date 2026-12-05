@@ -24,3 +24,4 @@
 
 - [Structs, pointers, and numeric results](pointers-and-structs/)
 - [Struct composition and slice operations](structs-and-slices/)
+- [Maps, method receivers, and state](maps-and-methods/)
