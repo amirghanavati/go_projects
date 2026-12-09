@@ -13,3 +13,4 @@ No entries yet.
 ## Concept notes
 
 - [Concurrent batch processing](concurrency/ordered-batches/)
+- [Atomic counters for concurrent metrics](concurrency/atomic-counters/)
