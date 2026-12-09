@@ -9,3 +9,7 @@
 ## Tutorials and exercises
 
 No entries yet.
+
+## Concept notes
+
+- [Concurrent batch processing](concurrency/ordered-batches/)
