@@ -15,3 +15,4 @@ No entries yet.
 - [Concurrent batch processing](concurrency/ordered-batches/)
 - [Atomic counters for concurrent metrics](concurrency/atomic-counters/)
 - [Concurrent purchases with a mutex](concurrency/inventory-mutex/)
+- [First reply with select and a timeout](concurrency/select-timeout/)
