@@ -26,3 +26,4 @@
 - [Struct composition and slice operations](structs-and-slices/)
 - [Maps, method receivers, and state](maps-and-methods/)
 - [Withdrawal validation and errors](errors/withdrawal-errors/)
+- [Converting panics to errors with SafeExecutor](errors/safe-executor/)
