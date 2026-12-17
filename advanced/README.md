@@ -16,3 +16,4 @@ No entries yet.
 - [Atomic counters for concurrent metrics](concurrency/atomic-counters/)
 - [Concurrent purchases with a mutex](concurrency/inventory-mutex/)
 - [First reply with select and a timeout](concurrency/select-timeout/)
+- [Gutex with a buffered channel](concurrency/channel-mutex/)
